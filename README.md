@@ -83,7 +83,7 @@ The main objective is to transform raw sales data into meaningful business insig
 
 ## Project Files
 
-- `Sales_Performance_Analysis.xlsx` – Complete Excel workbook containing the dataset, analysis, PivotTables, charts, and interactive dashboard.
+- `Sales Data Analysis.xlsx` – Complete Excel workbook containing the dataset, analysis, PivotTables, charts, and interactive dashboard.
 
 ## Author
 
